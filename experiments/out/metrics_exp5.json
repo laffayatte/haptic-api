@@ -1,0 +1,30 @@
+[
+  {
+    "key": "t5_acao",
+    "amean": 83.6,
+    "pct_strong": 15.2,
+    "pct_pause": 46.7,
+    "events_s": 1.5
+  },
+  {
+    "key": "t5_musica",
+    "amean": 175.1,
+    "pct_strong": 53.8,
+    "pct_pause": 1.8,
+    "events_s": 1.9
+  },
+  {
+    "key": "t5_fala",
+    "amean": 123.9,
+    "pct_strong": 30.6,
+    "pct_pause": 23.8,
+    "events_s": 3.64
+  },
+  {
+    "key": "t5_ambiente",
+    "amean": 255.0,
+    "pct_strong": 100.0,
+    "pct_pause": 0.0,
+    "events_s": 0.0
+  }
+]

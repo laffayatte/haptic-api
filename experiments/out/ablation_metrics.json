@@ -1,0 +1,10 @@
+{
+  "comIA": {
+    "voz": 0.89,
+    "bateria": 0.12
+  },
+  "semIA": {
+    "voz": 0.62,
+    "bateria": 0.42
+  }
+}

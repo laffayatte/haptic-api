@@ -1,0 +1,178 @@
+[
+  {
+    "name": "p1_regular",
+    "desc": "Pulso regular isocrono, amplitude constante",
+    "n_beats": 8,
+    "in_amp": [
+      0.7,
+      0.7,
+      0.7,
+      0.7,
+      0.7,
+      0.7,
+      0.7,
+      0.7
+    ],
+    "modes": [
+      {
+        "mode": "voice",
+        "fidelity_corr": 0.957,
+        "pulses_detected": 8,
+        "out_peak": [
+          255,
+          255,
+          255,
+          255,
+          255,
+          255,
+          255,
+          255
+        ],
+        "std_ioi_ms": 2.8,
+        "out_peak_cv_pct": 0.0
+      },
+      {
+        "mode": "movie",
+        "fidelity_corr": 0.924,
+        "pulses_detected": 8,
+        "out_peak": [
+          255,
+          255,
+          255,
+          255,
+          255,
+          255,
+          255,
+          255
+        ],
+        "std_ioi_ms": 1.1,
+        "out_peak_cv_pct": 0.0
+      }
+    ],
+    "figure": "/mnt/c/Users/jhonm/Documents/.Documentos/Faculdade/TCC/João_Marques___TCC (1)/images/exp2_p1_regular.png"
+  },
+  {
+    "name": "p2_acento",
+    "desc": "Acento metrico no 4o tempo (tum-tum-tum-TUM)",
+    "n_beats": 12,
+    "in_amp": [
+      0.2,
+      0.2,
+      0.2,
+      1.0,
+      0.2,
+      0.2,
+      0.2,
+      1.0,
+      0.2,
+      0.2,
+      0.2,
+      1.0
+    ],
+    "modes": [
+      {
+        "mode": "voice",
+        "fidelity_corr": 0.936,
+        "pulses_detected": 12,
+        "out_peak": [
+          85,
+          85,
+          102,
+          255,
+          102,
+          85,
+          102,
+          255,
+          102,
+          85,
+          85,
+          255
+        ],
+        "std_ioi_ms": 1.2,
+        "accent_ratio_out": 2.76
+      },
+      {
+        "mode": "movie",
+        "fidelity_corr": 0.895,
+        "pulses_detected": 12,
+        "out_peak": [
+          85,
+          136,
+          136,
+          255,
+          170,
+          153,
+          119,
+          255,
+          170,
+          170,
+          136,
+          255
+        ],
+        "std_ioi_ms": 1.2,
+        "accent_ratio_out": 1.8
+      }
+    ],
+    "figure": "/mnt/c/Users/jhonm/Documents/.Documentos/Faculdade/TCC/João_Marques___TCC (1)/images/exp2_p2_acento.png"
+  },
+  {
+    "name": "p3_rampa",
+    "desc": "Crescendo: rampa linear de intensidade do fraco ao forte",
+    "n_beats": 10,
+    "in_amp": [
+      0.15,
+      0.244,
+      0.339,
+      0.433,
+      0.528,
+      0.622,
+      0.717,
+      0.811,
+      0.906,
+      1.0
+    ],
+    "modes": [
+      {
+        "mode": "voice",
+        "fidelity_corr": 0.933,
+        "pulses_detected": 9,
+        "out_peak": [
+          68,
+          102,
+          153,
+          204,
+          238,
+          255,
+          255,
+          255,
+          255,
+          255
+        ],
+        "std_ioi_ms": 2.7,
+        "pearson_in_out": 0.885,
+        "spearman_in_out": 1.0
+      },
+      {
+        "mode": "movie",
+        "fidelity_corr": 0.887,
+        "pulses_detected": 9,
+        "out_peak": [
+          51,
+          187,
+          255,
+          255,
+          255,
+          255,
+          255,
+          255,
+          255,
+          255
+        ],
+        "std_ioi_ms": 0.9,
+        "pearson_in_out": 0.646,
+        "spearman_in_out": 1.0
+      }
+    ],
+    "figure": "/mnt/c/Users/jhonm/Documents/.Documentos/Faculdade/TCC/João_Marques___TCC (1)/images/exp2_p3_rampa.png"
+  }
+]
